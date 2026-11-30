@@ -7,8 +7,8 @@
   "packages": [
     "autoware_carla_interface_v2"
   ],
-  "last_run_url": "https://github.com/autowarefoundation/autoware-index/actions/runs/46275181760",
-  "at": "2026-11-29T14:56:29Z",
+  "last_run_url": "https://github.com/autowarefoundation/autoware-index/actions/runs/46479385712",
+  "at": "2026-11-30T18:02:56Z",
   "index_dependencies": {
     "autoware_carla_interface_v2": [
       "tamagawa_imu_driver"
