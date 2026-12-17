@@ -218,3 +218,17 @@ repositories:
           - simulator
         index_dependencies:
           - tamagawa_imu_driver
+  tum-autoware-highway-overtaking:
+    url: https://github.com/TUM-AVS/TUM-Autoware-Highway-Overtaking
+    ref:
+      kind: branch
+      value: main
+    governance: community
+    maintainers:
+      - name: Marvin Seegert
+        email: marvin.seegert@tum.de
+        github: marvsee
+    packages:
+      tum_highway_overtaking:
+        tags:
+          - planning
