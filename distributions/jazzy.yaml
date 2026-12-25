@@ -218,3 +218,20 @@ repositories:
           - simulator
         index_dependencies:
           - tamagawa_imu_driver
+  colcon_minicarla_test:
+    url: https://github.com/hakuturu583/colcon_minicarla_test
+    ref:
+      kind: tag
+      value: 0.1.0
+    governance: community
+    maintainers:
+      - name: Masaya Kataoka
+        email: ms.kataoka@gmail.com
+        github: hakuturu583
+    packages:
+      colcon_minicarla_test:
+        tags:
+          - testing
+          - simulator
+        description: Closed-loop scenario tests of the planners in a launch file, in lockstep
+          with mini-carla (no GPU), run by colcon test.
