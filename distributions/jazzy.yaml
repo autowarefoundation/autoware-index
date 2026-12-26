@@ -222,7 +222,7 @@ repositories:
     url: https://github.com/hakuturu583/colcon_minicarla_test
     ref:
       kind: tag
-      value: 0.1.0
+      value: 0.3.0
     governance: community
     maintainers:
       - name: Masaya Kataoka
@@ -233,5 +233,5 @@ repositories:
         tags:
           - testing
           - simulator
-        description: Closed-loop scenario tests of the planners in a launch file, in lockstep
+        description: Closed-loop scenario tests of the nodes in a launch file, in lockstep
           with mini-carla (no GPU), run by colcon test.
