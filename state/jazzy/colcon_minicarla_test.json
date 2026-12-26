@@ -2,11 +2,11 @@
   "url": "https://github.com/hakuturu583/colcon_minicarla_test",
   "ref": {
     "kind": "tag",
-    "value": "0.1.0"
+    "value": "0.3.0"
   },
   "packages": [
     "colcon_minicarla_test"
   ],
-  "last_run_url": "https://github.com/autowarefoundation/autoware-index/actions/runs/51794954155",
-  "at": "2026-12-25T13:53:43Z"
+  "last_run_url": "https://github.com/autowarefoundation/autoware-index/actions/runs/51895484215",
+  "at": "2026-12-26T04:22:11Z"
 }
